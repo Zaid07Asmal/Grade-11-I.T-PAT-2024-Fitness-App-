@@ -1,0 +1,30 @@
+unit DM_DMpas;
+
+interface
+
+uses
+  SysUtils, Classes, DB, ADODB;
+
+type
+  TDataModule1 = class(TDataModule)
+    DataSource1: TDataSource;
+    ADOConnection1: TADOConnection;
+    ADOusers: TADOTable;
+    ADOfood: TADOTable;
+    DATAfood: TDataSource;
+    foodquery: TADOQuery;
+    DAtaqury: TDataSource;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  DataModule1: TDataModule1;
+
+implementation
+
+{$R *.dfm}
+
+end.
